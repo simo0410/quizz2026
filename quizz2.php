@@ -1,4 +1,4 @@
-<?php
+gita<?php
 //Sécurisation (Authorization)
 
 //Déclaration des variables, constantes et fonctions
